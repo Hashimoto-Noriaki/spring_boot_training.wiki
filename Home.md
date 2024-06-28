@@ -1,19 +1,19 @@
 # Spring Boot入門
 
-# OpenJDK 17のインストール
+### OpenJDK 17のインストール
 ***OpenJDK***をインストールします。
 JDKとはJavaソフトウエア開発をするオープンソースプロジェクトと、
 Java仮想マシンのJavaVMやJavaコンパイラなどを含む開発環境・実行環境を含むJavaSEに基づいた開発ツールキットです。
 
 今回はこの開発ツールキットのMicrosoft Build of OpenJDK17.0.x LTSをインストールしていきます。
 
-# LTSとは
+### LTSとは
 LTSとは Long Term Support の略字です。普通のバージョンよりサポートされる期間が長いバージョンにLTSが付与されます。最新バージョンで改善されたセキュリティアップデートなども含まれますので、バージョンを選ぶ時は基本的にLTSを選んでおくと良いでしょう。
 執筆時点での最新バージョンは17.0.3LTSですが、今後新しいバージョンが出た場合はそちらを選択していただいて結構です。
 
-# 前提OS(Mac)
+### 前提OS(Mac)
 
-# SpringBoot環境構築
+### SpringBoot環境構築
 1. JDKのインストール
 Spring Bootを実行するためにはJava Development Kit（JDK）が必要です。最新のJDKをインストールします。
 
@@ -56,7 +56,7 @@ SpringBootアプリケーションを開発・及びデプロイするための�
 3.***MaterialIconTheme***のインストール
 必須ではない
 
-# Rbenvと衝突してトラブル
+### Rbenvと衝突してトラブル
 
 新規作成をしようとしたら以下のようになってしまいました。
 ```
@@ -76,7 +76,7 @@ source "$HOME/.sdkman/bin/sdkman-init.sh"
 sdk install springboot
 ```
 
-# 新規作成
+### 新規作成
 上記の対応が終わって以下のコマンドで新規作成です。
 
 ```
